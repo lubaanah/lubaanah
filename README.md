@@ -23,3 +23,13 @@ Foundational SQL; basics in Python, Pandas, NumPy, Excel and Power BI. I have ac
 ## Currently learning
 
 Strengthening my SQL and Python foundations, exploring data visualization, and applying machine learning concepts through coursework and projects.
+
+## Study repositories
+
+These are third-party study copies, not my original work.
+
+[Finance Analytics Dashboard](https://github.com/lubaanah/finance-analytics-dashboard-study) — SQL and Python/Streamlit analysis of sample personal-finance transactions.
+
+[Credit Card Fraud Detection](https://github.com/lubaanah/credit-card-fraud-detection-study) — transaction analysis and machine learning for fraud detection.
+
+[Airbnb Price Prediction](https://github.com/lubaanah/airbnb-price-prediction-study) — a machine-learning study copy for predicting listing prices.
