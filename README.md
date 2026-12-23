@@ -22,7 +22,7 @@ Foundational SQL; basics in Python, Pandas, NumPy, Excel and Power BI. I have ac
 
 ## Currently learning
 
-Strengthening my SQL and Python foundations, exploring data visualization, and applying machine learning concepts through coursework and projects.
+Strengthening my SQL and Python foundations, exploring data visualization, and applying machine learning concepts through coursework and projects. I want to develop SQL joins and aggregations, data validation, dashboard reporting, and communicating findings.
 
 ## Study repositories
 
