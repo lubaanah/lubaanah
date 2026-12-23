@@ -33,3 +33,7 @@ These are third-party study copies, not my original work.
 [Credit Card Fraud Detection](https://github.com/lubaanah/credit-card-fraud-detection-study) — transaction analysis and machine learning for fraud detection.
 
 [Airbnb Price Prediction](https://github.com/lubaanah/airbnb-price-prediction-study) — a machine-learning study copy for predicting listing prices.
+
+[Financial KPI Dashboard](https://github.com/lubaanah/financial-kpi-dashboard-study) — interactive SQL/Python and Chart.js dashboard using synthetic NBFC data.
+
+[Financial Planning & Forecasting](https://github.com/lubaanah/financial-planning-forecasting-study) — Streamlit study copy for financial analytics, forecasting and scenario analysis.
