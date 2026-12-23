@@ -1,16 +1,13 @@
-## Hi there 👋
+# lubaanah
 
-<!--
-**lubaanah/lubaanah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building web applications and exploring machine learning with Python, Flask, and TypeScript.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[DeepFake Detection](https://github.com/lubaanah/DeepFake-Detection) — A Flask application for classifying uploaded images and videos with a machine-learning model.
+
+[AutoWeb](https://github.com/lubaanah/autoweb-app) — A TypeScript web application for Lista, a German-learning project.
+
+## Technologies
+
+Python · Flask · TypeScript
