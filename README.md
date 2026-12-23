@@ -1,41 +1,25 @@
-# Lubaanah Tasnim A
+# Hi, I'm Lubaanah 👋
 
-Currently pursuing an MSc in Data Analytics and Artificial Intelligence at CHRIST University. Interested in data analysis, machine learning and real-world applications of AI, and seeking an internship to develop practical skills and gain industry experience.
+**MSc Data Analytics & AI at CHRIST University** · Data analysis · Machine learning
 
-## Education
+I'm interested in data analysis and real-world applications of AI, and I'm looking for an internship to develop practical skills. I studied Computer Science with Cognitive Systems at Sri Ramakrishna College of Arts & Science.
 
-**MSc Data Analytics and Artificial Intelligence** — CHRIST University, Bengaluru (2026–present)
+---
 
-**BSc Computer Science with Cognitive Systems** — Sri Ramakrishna College of Arts & Science, Coimbatore (2023–2026)
+## Tech stack
 
-## Experience
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4DABCF?style=flat-square&logo=numpy&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-**Python and Machine Learning Intern | Robomiracle Technologies** (January–February 2025)
+Foundational SQL; basics in Python, Pandas, NumPy, Excel and Power BI. I have academic exposure to machine learning and am learning Git and GitHub.
 
-Assisted with a Python-based face-recognition attendance system during a UG internship. Worked with student records in Excel and explored automated attendance and absentee reporting.
+## Projects & exploration
 
-## Academic projects
+**Online shoppers purchase intention** — Applied logistic regression to predict online purchase intention and evaluated the model using accuracy, precision, recall and F1-score.
 
-**Online Shoppers Purchase Intention Prediction** — Applied logistic regression in an MSc academic project to predict online purchase intention; evaluated the model using accuracy, precision, recall and F1-score.
+**Student performance classification** — Explored a linear SVM using student attendance and academic performance data, and visualized its decision boundary and support vectors.
 
-**Student Performance Classification using SVM** — Explored a linear support vector machine using student attendance and academic performance data; visualized the decision boundary and support vectors as part of an academic exercise.
+**Face-recognition attendance system** — Assisted with a Python-based system during an internship at Robomiracle Technologies, working with student records in Excel and exploring attendance reporting.
 
-## Technical skills
+## Currently learning
 
-**SQL (foundational, hands-on):** SELECT, filtering, aggregates, GROUP BY, table creation and updates.
-
-**Programming (basic):** Python, Pandas and NumPy.
-
-**Data analysis and visualization (basic):** Excel, Power BI, exploratory data analysis and charts.
-
-**Machine learning (academic exposure):** Logistic regression, classification and SVM.
-
-**Tools:** Jupyter Notebook, VS Code and MySQL Workbench.
-
-## GitHub repositories
-
-[DeepFake Detection](https://github.com/lubaanah/DeepFake-Detection) · [AutoWeb](https://github.com/lubaanah/autoweb-app)
-
-## Certification
-
-Python 3 — Codecademy
+Strengthening my SQL and Python foundations, exploring data visualization, and applying machine learning concepts through coursework and projects.
